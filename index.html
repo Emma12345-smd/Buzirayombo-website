@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Welcome to Buzirayombo Secondary School. Education, discipline and academic excellence.">
+
+    <title>Buzirayombo Secondary School</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            <h2>
+                BUZIRAYOMBO
+                <span>SECONDARY SCHOOL</span>
+            </h2>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav class="navbar" aria-label="Main navigation">
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#academic">Academic</a></li>
+                <li><a href="#department">Department</a></li>
+                <li><a href="#vision">Vision & Mission</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#location">Location</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#login">Login</a></li>
+
+                <li>
+                    <button id="logoutBtn" type="button">
+                        Logout
+                    </button>
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home" class="home">
+
+            <div class="home-content">
+
+                <h1>
+                    WELCOME TO
+                    <span>BUZIRAYOMBO SECONDARY SCHOOL</span>
+                </h1>
+
+                <p>
+                    Welcome to Buzirayombo Secondary School.
+                    We are committed to providing quality education,
+                    academic excellence and discipline.
+                </p>
+
+                <a href="#about" class="btn">
+                    Explore More
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section">
+
+            <h2>About Our School</h2>
+
+            <p>
+                Buzirayombo Secondary School is an educational
+                institution dedicated to teaching, learning,
+                discipline and academic development.
+            </p>
+
+        </section>
+
+        <!-- ACADEMIC SECTION -->
+        <section id="academic" class="section">
+
+            <h2>Academic</h2>
+
+            <p>
+                Our academic section focuses on teaching,
+                learning and supporting students to achieve
+                their educational goals.
+            </p>
+
+        </section>
+
+        <!-- DEPARTMENT SECTION -->
+        <section id="department" class="section">
+
+            <h2>Our Departments</h2>
+
+            <div class="department-container">
+
+                <div class="department-card">
+                    <h3>Science Department</h3>
+                    <p>
+                        Focused on science education
+                        and practical learning.
+                    </p>
+                </div>
+
+                <div class="department-card">
+                    <h3>Mathematics Department</h3>
+                    <p>
+                        Promoting mathematical knowledge
+                        and problem solving.
+                    </p>
+                </div>
+
+                <div class="department-card">
+                    <h3>Languages Department</h3>
+                    <p>
+                        Developing communication
+                        and language skills.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- VISION AND MISSION -->
+        <section id="vision" class="section">
+
+            <h2>Vision and Mission</h2>
+
+            <div class="vision-container">
+
+                <div class="vision-card">
+                    <h3>Our Vision</h3>
+                    <p>
+                        To be a center of quality education
+                        and academic excellence.
+                    </p>
+                </div>
+
+                <div class="vision-card">
+                    <h3>Our Mission</h3>
+                    <p>
+                        To provide quality education,
+                        promote discipline and develop
+                        responsible students.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SCHOOL HERO IMAGE -->
+        <section class="hero" aria-label="School image">
+
+            <img
+                id="schoolImage"
+                src="images/school.jpg"
+                alt="Buzirayombo Secondary School">
+
+        </section>
+
+        <!-- SCHOOL GALLERY -->
+        <section id="gallery" class="gallery">
+
+            <h2>School Gallery</h2>
+
+            <div class="gallery-container">
+
+                <figure class="gallery-item">
+                    <img
+                        id="galleryImage1"
+                        src="images/gallery1.jpg"
+                        alt="School gallery image one"
+                        loading="lazy">
+                </figure>
+
+                <figure class="gallery-item">
+                    <img
+                        id="galleryImage2"
+                        src="images/gallery2.jpg"
+                        alt="School gallery image two"
+                        loading="lazy">
+                </figure>
+
+                <figure class="gallery-item">
+                    <img
+                        id="galleryImage3"
+                        src="images/gallery3.jpg"
+                        alt="School gallery image three"
+                        loading="lazy">
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- LOCATION SECTION -->
+        <section id="location" class="section">
+
+            <h2>Our Location</h2>
+
+            <p>
+                Visit Buzirayombo Secondary School.
+                Our exact location and map will be added here.
+            </p>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section">
+
+            <h2>Contact Us</h2>
+
+            <form id="contactForm">
+
+                <label for="contactName">Your Name</label>
+                <input
+                    type="text"
+                    id="contactName"
+                    name="name"
+                    placeholder="Your Name"
+                    required>
+
+                <label for="contactEmail">Your Email</label>
+                <input
+                    type="email"
+                    id="contactEmail"
+                    name="email"
+                    placeholder="Your Email"
+                    required>
+
+                <label for="contactSubject">Subject</label>
+                <input
+                    type="text"
+                    id="contactSubject"
+                    name="subject"
+                    placeholder="Subject"
+                    required>
+
+                <label for="contactMessage">Your Message</label>
+                <textarea
+                    id="contactMessage"
+                    name="message"
+                    placeholder="Your Message"
+                    required></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- REGISTER SECTION -->
+        <section id="register" class="section">
+
+            <h2>Create Account</h2>
+
+            <form id="registerForm">
+
+                <label for="registerName">Full Name</label>
+                <input
+                    type="text"
+                    id="registerName"
+                    name="fullname"
+                    placeholder="Full Name"
+                    required>
+
+                <label for="registerEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="registerEmail"
+                    name="email"
+                    placeholder="Email Address"
+                    required>
+
+                <label for="registerPassword">Create Password</label>
+                <input
+                    type="password"
+                    id="registerPassword"
+                    name="password"
+                    placeholder="Create Password"
+                    required>
+
+                <button type="submit">
+                    Register
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- LOGIN SECTION -->
+        <section id="login" class="section">
+
+            <h2>Login</h2>
+
+            <form id="loginForm">
+
+                <label for="loginEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    name="email"
+                    placeholder="Email Address"
+                    required>
+
+                <label for="loginPassword">Password</label>
+                <input
+                    type="password"
+                    id="loginPassword"
+                    name="password"
+                    placeholder="Password"
+                    required>
+
+                <button type="submit">
+                    Login
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h3>BUZIRAYOMBO SECONDARY SCHOOL</h3>
+
+        <p>Education | Discipline | Excellence</p>
+
+        <p>
+            &copy; 2026 Buzirayombo Secondary School.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
